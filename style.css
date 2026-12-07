@@ -130,3 +130,45 @@ html.dark .pricing-table table tbody td {
 html.dark .pricing-table table tbody tr:hover td {
   background: #1b1b1f;
 }
+
+/* Shutdown notice banner: same look as the harogo.ai announcement bar
+   (harogo-web landing/*.html .shutdown-bar). Pale amber, dark text, centered. */
+#banner {
+  background-color: #fff7e6;
+  border-bottom: 1px solid #f1d9a6;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+#banner > div {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+#banner [data-streamdown="strong"] {
+  font-weight: 600;
+}
+
+#banner a {
+  font-weight: inherit;
+  text-underline-offset: 3px;
+}
+
+#banner a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Mintlify forces white banner text with an !important utility inside @layer utilities.
+   Unlayered !important loses to it; !important in an earlier layer (theme) wins. */
+@layer theme {
+  #banner,
+  #banner * {
+    color: #5b3b00 !important;
+  }
+
+  #banner [data-streamdown="strong"] {
+    color: #3d2800 !important;
+  }
+}

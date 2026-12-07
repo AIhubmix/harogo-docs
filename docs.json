@@ -14,6 +14,11 @@
       {
         "language": "en",
         "default": true,
+        "banner": {
+          "content": "**Harogo will shut down at 00:00 UTC+8 on January 7, 2027.** We've made this decision due to a change in our business plans. From then on, the console and API will no longer be available, so please plan ahead. We recommend switching to [AIHubMix Cloud](https://aihubmix.com/cloud?utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), the cloud coding agent from AIHubMix. For questions about your subscription or balance, contact [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Getting Started",
@@ -45,6 +50,11 @@
       },
       {
         "language": "ja",
+        "banner": {
+          "content": "**Harogoは2027年1月7日0:00（UTC+8）にサービスを終了します。** 事業方針の変更により、サービスの終了を決定しました。終了後はコンソールとAPIをご利用いただけなくなりますので、お早めにご準備ください。今後はクラウドのコーディングAgent「[AIHubMix Cloud](https://aihubmix.com/cloud?lang=ja&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs)」のご利用をおすすめします。サブスクリプションや残高に関するお問い合わせは [support@harogo.ai](mailto:support@harogo.ai) までご連絡ください。",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "はじめに",
@@ -76,6 +86,11 @@
       },
       {
         "language": "ko",
+        "banner": {
+          "content": "**Harogo 서비스가 2027년 1월 7일 0시(UTC+8)에 종료됩니다.** 사업 계획 변경에 따라 서비스를 종료하기로 결정했습니다. 종료 이후에는 콘솔과 API를 사용할 수 없으니 미리 준비해 주세요. 앞으로는 클라우드 코딩 에이전트 [AIHubMix Cloud](https://aihubmix.com/cloud?lang=ko&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs)를 이용해 보시기를 권해 드립니다. 구독이나 잔액 관련 문의는 [support@harogo.ai](mailto:support@harogo.ai)로 연락해 주세요.",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "시작하기",
@@ -107,6 +122,11 @@
       },
       {
         "language": "de",
+        "banner": {
+          "content": "**Harogo wird am 7. Januar 2027 um 00:00 Uhr (UTC+8) eingestellt.** Wir haben diese Entscheidung aufgrund geschäftlicher Veränderungen getroffen. Ab diesem Zeitpunkt sind die Konsole und die API nicht mehr verfügbar. Bitte planen Sie rechtzeitig um. Wir empfehlen Ihnen den Umstieg auf [AIHubMix Cloud](https://aihubmix.com/cloud?lang=de&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), den Cloud-Coding-Agent von AIHubMix. Bei Fragen zu Ihrem Abo oder Guthaben schreiben Sie an [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Erste Schritte",
@@ -138,6 +158,11 @@
       },
       {
         "language": "es",
+        "banner": {
+          "content": "**Harogo cerrará el 7 de enero de 2027 a las 00:00 (UTC+8).** Hemos tomado esta decisión debido a cambios en nuestro negocio. A partir de ese momento, la consola y la API dejarán de estar disponibles, así que te recomendamos prepararte con antelación. Te sugerimos pasarte a [AIHubMix Cloud](https://aihubmix.com/cloud?lang=es&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), el agente de programación en la nube de AIHubMix. Si tienes preguntas sobre tu suscripción o tu saldo, escríbenos a [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Primeros pasos",
@@ -169,6 +194,11 @@
       },
       {
         "language": "fr",
+        "banner": {
+          "content": "**Harogo fermera le 7 janvier 2027 à 00 h 00 (UTC+8).** Nous avons pris cette décision en raison d'une évolution de notre activité. À partir de ce moment, la console et l'API ne seront plus disponibles. Nous vous invitons à anticiper. Nous vous recommandons de passer à [AIHubMix Cloud](https://aihubmix.com/cloud?lang=fr&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), l'agent de codage dans le cloud d'AIHubMix. Pour toute question sur votre abonnement ou votre solde, écrivez-nous à [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Premiers pas",
@@ -200,6 +230,11 @@
       },
       {
         "language": "pt",
+        "banner": {
+          "content": "**Harogo será encerrado em 7 de janeiro de 2027, às 00:00 (UTC+8).** Tomamos essa decisão devido a mudanças no nosso negócio. A partir desse momento, o console e a API deixarão de estar disponíveis, por isso recomendamos que você se prepare com antecedência. Sugerimos que você passe a usar o [AIHubMix Cloud](https://aihubmix.com/cloud?lang=pt&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), o agente de programação na nuvem da AIHubMix. Em caso de dúvidas sobre sua assinatura ou saldo, escreva para [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Primeiros passos",
@@ -231,6 +266,11 @@
       },
       {
         "language": "ru",
+        "banner": {
+          "content": "**Harogo прекратит работу 7 января 2027 года в 00:00 (UTC+8).** Мы приняли это решение в связи с изменениями в бизнесе. С этого момента консоль и API будут недоступны, поэтому, пожалуйста, подготовьтесь заранее. Рекомендуем перейти на [AIHubMix Cloud](https://aihubmix.com/cloud?lang=ru&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs) — облачный агент для программирования от AIHubMix. Если у вас есть вопросы о подписке или балансе, напишите нам на [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Начало работы",
@@ -262,6 +302,11 @@
       },
       {
         "language": "tr",
+        "banner": {
+          "content": "**Harogo 7 Ocak 2027'de saat 00:00'da (UTC+8) kapanacak.** Bu kararı iş planlarımızdaki değişiklik nedeniyle aldık. Bu saatten itibaren konsol ve API kullanılamayacak; lütfen önceden hazırlık yapın. AIHubMix'in bulut tabanlı kodlama ajanı [AIHubMix Cloud](https://aihubmix.com/cloud?lang=tr&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs)'a geçmenizi öneririz. Aboneliğiniz veya bakiyenizle ilgili sorularınız için [support@harogo.ai](mailto:support@harogo.ai) adresine yazın.",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Başlarken",
@@ -293,6 +338,11 @@
       },
       {
         "language": "pl",
+        "banner": {
+          "content": "**Harogo przestanie działać 7 stycznia 2027 r. o godz. 00:00 (UTC+8).** Podjęliśmy tę decyzję w związku ze zmianami w naszej działalności. Od tego momentu konsola i API nie będą dostępne, więc przygotuj się z wyprzedzeniem. Polecamy przejście na [AIHubMix Cloud](https://aihubmix.com/cloud?lang=pl&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs) — chmurowego agenta do programowania od AIHubMix. Jeśli masz pytania dotyczące subskrypcji lub salda, napisz do nas na [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Pierwsze kroki",
@@ -324,6 +374,11 @@
       },
       {
         "language": "nl",
+        "banner": {
+          "content": "**Harogo stopt op 7 januari 2027 om 00:00 uur (UTC+8).** We hebben dit besluit genomen vanwege veranderingen in onze bedrijfsplannen. Vanaf dat moment zijn de console en de API niet meer beschikbaar, dus bereid je op tijd voor. We raden je aan over te stappen op [AIHubMix Cloud](https://aihubmix.com/cloud?lang=nl&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), de cloud-coding-agent van AIHubMix. Heb je vragen over je abonnement of saldo? Mail ons via [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Aan de slag",
@@ -355,6 +410,11 @@
       },
       {
         "language": "it",
+        "banner": {
+          "content": "**Harogo chiuderà il 7 gennaio 2027 alle 00:00 (UTC+8).** Abbiamo preso questa decisione a causa di cambiamenti nella nostra attività. Da quel momento la console e l'API non saranno più disponibili, quindi ti consigliamo di prepararti per tempo. Ti suggeriamo di passare ad [AIHubMix Cloud](https://aihubmix.com/cloud?lang=it&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), l'agente di coding in cloud di AIHubMix. Per domande sul tuo abbonamento o sul tuo saldo, scrivici a [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Per iniziare",
@@ -386,6 +446,11 @@
       },
       {
         "language": "vi",
+        "banner": {
+          "content": "**Harogo sẽ ngừng hoạt động lúc 00:00 (UTC+8) ngày 7 tháng 1 năm 2027.** Chúng tôi đưa ra quyết định này do điều chỉnh kế hoạch kinh doanh. Kể từ thời điểm đó, bảng điều khiển và API sẽ không còn khả dụng, vì vậy vui lòng chuẩn bị trước. Chúng tôi khuyên bạn chuyển sang [AIHubMix Cloud](https://aihubmix.com/cloud?lang=vi&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs), agent lập trình trên đám mây của AIHubMix. Nếu có thắc mắc về gói đăng ký hoặc số dư, vui lòng liên hệ [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Bắt đầu",
@@ -417,6 +482,11 @@
       },
       {
         "language": "uk",
+        "banner": {
+          "content": "**Harogo припинить роботу 7 січня 2027 року о 00:00 (UTC+8).** Ми ухвалили це рішення через зміни в нашому бізнесі. З цього моменту консоль і API будуть недоступні, тож, будь ласка, підготуйтеся заздалегідь. Радимо перейти на [AIHubMix Cloud](https://aihubmix.com/cloud?lang=uk&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs) — хмарний агент для програмування від AIHubMix. Якщо у вас є запитання щодо підписки або балансу, напишіть нам на [support@harogo.ai](mailto:support@harogo.ai).",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "Початок роботи",
@@ -448,6 +518,11 @@
       },
       {
         "language": "zh-Hant",
+        "banner": {
+          "content": "**Harogo 將於 2027 年 1 月 7 日 00:00（UTC+8）停止服務。** 因業務調整，我們決定關閉 Harogo。屆時控制台和 API 將無法使用，請提前做好安排。我們推薦你改用雲端 Coding Agent [AIHubMix Cloud](https://aihubmix.com/cloud?lang=zh-TW&utm_source=harogo&utm_medium=shutdown_notice&utm_campaign=harogo_shutdown&utm_content=docs)。如對訂閱或餘額有疑問，請聯絡 [support@harogo.ai](mailto:support@harogo.ai)。",
+          "type": "warning",
+          "dismissible": false
+        },
         "groups": [
           {
             "group": "開始使用",
